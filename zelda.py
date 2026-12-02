@@ -52,7 +52,7 @@ class Zelda:
             self.link.update()
             self.collectibles.update()
             self._update_screen()
-            self.clock.tick(240)
+            self.clock.tick(60)
             
             # Check for collisions between Link and collectibles
             collisions = pygame.sprite.spritecollide(self.link, self.collectibles, True)
